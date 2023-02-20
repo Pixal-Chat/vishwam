@@ -1,0 +1,108 @@
+{
+    "Jobs": [
+        {
+            "label": "Construction Worker",
+            "value": "constructionworker"
+        },
+        {
+            "label": "No Employement",
+            "value": "noemployement"
+        },
+        {
+            "label": "Farmer",
+            "value": "farmer"
+        },
+        {
+            "label": "School Peon",
+            "value": "schoolpeon"
+        },
+        {
+            "label": "Janitor",
+            "value": "janitor"
+        }
+    ],
+    "Pay Time": [
+        {
+            "label": "Daily Wages",
+            "value": "dailywages"
+        },
+        {
+            "label": "Monthly Income",
+            "value": "monthlyincome"
+        },
+        {
+            "label": "Yearly Income",
+            "value": "yearlyincome"
+        },
+        {
+            "label": "No Income",
+            "value": "noincome"
+        }
+    ],
+    "Pay": [
+        {
+            "label": "Below 1000rs",
+            "value": "1000rs"
+        },
+        {
+            "label": "Below 5000rs",
+            "value": "5000rs"
+        },
+        {
+            "label": "Below 10000rs",
+            "value": "10000rs"
+        },
+        {
+            "label": "Below 50000rs",
+            "value": "50000rs"
+        },
+        {
+            "label": "Above 50000rs",
+            "value": "50000rs+"
+        }
+    ],
+    "Ages": [
+        {
+            "label": "20 to 30yrs",
+            "value": "2030"
+        },
+        {
+            "label": "30 to 40yrs",
+            "value": "3040"
+        },
+        {
+            "label": "40 to 50yrs",
+            "value": "4050"
+        },
+        {
+            "label": "50 to 60yrs",
+            "value": "5060"
+        },
+        {
+            "label": "60 to 70yrs",
+            "value": "6070"
+        },
+        {
+            "label": "70 to 80yrs",
+            "value": "7080"
+        },
+        {
+            "label": "80 to 90yrs",
+            "value": "8090"
+        }
+    ],
+    "Gender": [
+        {
+            "label": "Male",
+            "value": "male"
+        },
+        {
+            "label": "Female",
+            "value": "female"
+        },
+        {
+            "label": "Rather Not Say",
+            "value": "custom"
+        }
+    ]
+}
